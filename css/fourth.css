@@ -1,0 +1,103 @@
+.fourth {
+  height: 90vh;
+  background-image: url(../img/4.jpg);
+  position: relative;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fourth > .fourth__box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  background-color: white;
+  padding: 3rem;
+  position: absolute;
+  top: -8rem;
+  width: 500px;
+  height: 500px;
+  left: 50;
+  right: 50;
+}
+
+.fourth > .fourth__box > h2 {
+  font-size: 60px;
+  font-weight: 900;
+  margin-bottom: 60px;
+}
+
+.fourth > .fourth__box > p {
+  font-size: 16px;
+  line-height: 2;
+}
+
+.fourth > .fourth__box > button {
+  width: 100px;
+  height: 50px;
+  padding: 1rem;
+  margin: 2rem 0;
+  transition: 0.4s;
+  color: white;
+  background: #403632;
+  border: 1px solid #403632;
+  cursor: pointer;
+}
+
+.fourth > .fourth__box > button:hover {
+  color: #403632;
+  background: #d5edeb;
+  border: 1px solid #403632;
+}
+
+.fourth > .fourth__box > h3 {
+  width: 450px;
+  height: 60px;
+  text-align: center;
+  margin: 1rem 0;
+  padding-top: 2rem;
+  border-top: 1px solid #eee;
+}
+
+@media screen and (max-width: 768px) {
+  .fourth {
+    width: 100%;
+    max-width: 100%;
+    height: 50vh;
+    margin: 20rem 0 0 0;
+  }
+
+  .fourth > .fourth__box {
+    width: 300px;
+    height: 300px;
+    padding: 1rem;
+  }
+
+  .fourth > .fourth__box > h2 {
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 10px;
+  }
+
+  .fourth > .fourth__box > p {
+    font-size: 12px;
+    line-height: 1.2;
+  }
+
+  .fourth > .fourth__box > button {
+    width: 100px;
+    height: 50px;
+    padding: 1rem;
+    margin: 1rem 0;
+  }
+
+  .fourth > .fourth__box > h3 {
+    width: 250px;
+    height: 60px;
+    margin: 0;
+    padding-top: 1rem;
+  }
+}
